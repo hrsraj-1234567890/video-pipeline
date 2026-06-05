@@ -1,37 +1,20 @@
-# Generated assets — never commit these
+# Generated assets — never commit
 projects/*/frames/*.png
 projects/*/frames/*.jpg
 projects/*/cinematic/*.mp4
-projects/*/overlays/*.mov
 projects/*/vo/*.wav
-projects/*/captions/*.ass
-projects/*/cache/
+projects/*/outputs/*.mp4
+projects/*/overlays/*.mov
 projects/*/renders/
-projects/*/outputs/
-projects/*/.state/
+projects/*/cache/
 
-# Keep folder structure but not binary assets
+# Keep folder structure
 !projects/*/frames/.gitkeep
 !projects/*/cinematic/.gitkeep
 !projects/*/outputs/.gitkeep
 
-# Python
+# System
+.DS_Store
 __pycache__/
 *.pyc
-.venv/
-*.egg-info/
-
-# Node (Remotion)
-node_modules/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Secrets — never commit
 .env
-*.env.local
-
-# VideoForge engine lives at /tmp/VideoForge — not in this repo
-# This repo is the CONTENT layer (brand, craft, projects, templates)
-# The ENGINE layer is VideoForge (separate repo)
