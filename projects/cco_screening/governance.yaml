@@ -1,0 +1,82 @@
+# VideoForge — Project-level Governance: raftaar/cco_screening
+# Inherits brand_brain/raftaar.yaml + templates/product_reel/governance.yaml
+# Overrides are ADDITIVE or EXPLICIT — only list deviations from base.
+
+project: raftaar/cco_screening
+audience_slice: government-regulator
+
+# ── Override: place names ─────────────────────────────────────────────────────
+# Base brand_brain/raftaar.yaml suppresses place names externally.
+# This video is a targeted bilateral screening — Dhanbad + Jharkhand are
+# strategic credibility anchors for a viewer whose regulatory domain includes
+# BCCL/ECL territory. Override scoped to this project only.
+place_names:
+  allowed: [Dhanbad, Jharkhand, Govindpur]
+  rationale: >
+    Viewer (Sajeesh Kumar N., CCO) has direct authority over Jharkhand coal
+    operations. Naming the deployment geography is proof, not liability.
+
+# ── Police-pride visual rule (hard constraint) ────────────────────────────────
+officer_visual_rule:
+  posture: upright_and_engaged          # never: slumped, fatigued, overwhelmed
+  setting: modern_police_office         # never: chaos, paper_avalanche, dark_station
+  framing: >
+    Officers carry institutional weight with pride and dedication.
+    RAFTAAR augments that pride — it does not rescue police from failure.
+    Paper files are tools of the trade, not symbols of defeat.
+  apply_to_beats: [02, 03, 06, 07, 08, 11]
+
+# ── Locked phrases ────────────────────────────────────────────────────────────
+locked_phrases:
+  - "Your data never leaves your district node."
+  - "The bot only drafts. The officer decides."
+  - "Sovereign AI Infrastructure for the Republic."
+  - "Dhanbad, Jharkhand."
+
+# ── Banned phrases ────────────────────────────────────────────────────────────
+banned_phrases:
+  - deep-tech
+  - startup
+  - SaaS
+  - cutting-edge
+  - game-changer
+  - disruption
+  - e-Sakshya           # complementary nudge shown but label must not dominate
+  - M1
+  - M2
+  - M3
+  - M4
+  - M5
+  - M6
+  - M7
+  - M8
+  - M9
+  - M10
+  - M11
+  - M12
+  - M13                 # module numbers internal-only; use capability descriptions
+
+# ── VO API ───────────────────────────────────────────────────────────────────
+vo:
+  provider: sarvam
+  speaker: hitesh
+  pace: 0.90
+  mode: continuous
+  silent_beats: [1, 3, 14, 15]     # beats with no VO (cinematic / silence)
+  api_key_env: SARVAM_API_KEY       # export sk_wl10mmgi_jj1eWb5qEPVypddgwE0cCU45
+
+# ── Video provider ────────────────────────────────────────────────────────────
+video:
+  default_provider: kling
+  default_model: kling-v2-1-master
+  aspect_ratio: "16:9"
+  fps: 24
+  beat_duration_s: 8.0
+
+# ── Masters ──────────────────────────────────────────────────────────────────
+masters:
+  - aspect_ratio: "16:9"
+    resolution: "1920x1080"
+    codec: h264
+    crf: 18
+    audio_bitrate: "192k"

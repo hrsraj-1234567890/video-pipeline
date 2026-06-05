@@ -1,0 +1,435 @@
+# VideoForge beat sheet — raftaar/cco_screening
+# Audience: government-regulator (CCO Sajeesh Kumar N.)
+# Template base: product_reel (extended to 120s / 15 beats)
+# All beats: 8s. Total: 120s.
+# Psychology arc: PRIDE → RECOGNITION → CONVICTION → TRUST → ASPIRATION
+
+beats:
+
+  # ── Beat 01: Cinematic opener — the eye (8s, irl) ────────────────────────
+  # Extreme closeup: proud Indian police officer eye + peaked cap brim.
+  # Score: low tabla + synth undertone. Slow zoom INTO pupil → black.
+  # Establishes: pride, sovereignty, India.
+  - id: beat_01
+    narrative_role: cinematic_opener
+    clip_type: irl
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_01.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_01.png    # extreme closeup eye + cap; to be generated
+    voiceover:
+      text: ""
+      silent: true
+    caption:
+      text: ""
+      silent: true
+    overlay:
+      enabled: false
+    sound:
+      music_bed: true
+      music_mood: regal_low              # tabla + synth undertone, low BPM
+
+  # ── Beat 02: Institutional weight — not failure (8s, mix) ────────────────
+  # Modern Indian police office. Officer upright, engaged, processing case file.
+  # Pride in the work. VO frames the SYSTEM constraint, never the officer.
+  - id: beat_02
+    narrative_role: institutional_context
+    clip_type: mix
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_02.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_02.png
+    voiceover:
+      text: "Eight crore cases. Every one of them important. India's police carry this load with dedication — in a system still built for paper."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "EIGHT CRORE CASES.\nIN A SYSTEM BUILT FOR PAPER."
+    overlay:
+      enabled: false
+    sound:
+      music_duck: true
+
+  # ── Beat 03: Human stake — the SP (8s, irl) ──────────────────────────────
+  # SP at desk. Engaged. Focused. Command posture. No caption — let it breathe.
+  - id: beat_03
+    narrative_role: human_stake
+    clip_type: irl
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_03.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_03.png
+    voiceover:
+      text: ""
+      silent: true
+    caption:
+      text: ""
+      silent: true
+    overlay:
+      enabled: false
+    sound:
+      music_duck: false
+      music_mood: reflective_pause
+
+  # ── Beat 04: Philosophy reveal — sovereign AI (8s, digital/MG) ───────────
+  # On-prem architecture diagram: district node ↔ mobile ↔ RIA desktop.
+  # Text: "Your data never leaves your district node."
+  - id: beat_04
+    narrative_role: philosophy_reveal
+    clip_type: digital
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: remotion
+      composition: Beat04MG
+      prompt_file: beats/beat_04.prompt.md
+      aspect_ratio: "16:9"
+    voiceover:
+      text: "RAFTAAR. Sovereign AI for Indian Police. Built on-premise. No foreign cloud. No SaaS dependency. Intelligence that stays where it belongs."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "YOUR DATA NEVER LEAVES\nYOUR DISTRICT NODE."
+    overlay:
+      enabled: true
+      components: [lower_third]
+      lower_third_text: "On-Premise · District-Local · Sovereign"
+    sound:
+      music_duck: true
+
+  # ── Beat 05: @raftaar co-investigator — role-scaled (8s, mix) ────────────
+  # SP bot screen: @raftaar reads 3 selected messages → drafts supervision note.
+  # sn-grill questions appear. "Send north → RIA" button.
+  # Source: hero moment #6 from raftaar_chat_DEMO.html
+  - id: beat_05
+    narrative_role: feature_copilot
+    clip_type: mix
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_05.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_05.png    # screenshot from raftaar_chat_DEMO.html s9 (SP bot)
+    voiceover:
+      text: "SP ke saath: cross-case intelligence. IO ke saath: case diary, arrest. Same @raftaar, role ke hisaab se. Sirf jo aap select karo."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "SAME @RAFTAAR.\nROLE-SCALED."
+    overlay:
+      enabled: true
+      components: [copilot_chip, side_pill]
+      copilot_chip_text: "⚡ Copilot"
+      side_pill_text: "SP · Co-Investigator mode"
+    sound:
+      music_duck: true
+
+  # ── Beat 06: Coal theft case — the CCO anchor (8s, mix) ──────────────────
+  # ANCHOR BEAT FOR CCO. Channel 442/25 Coal theft.
+  # SHO message → IO seizure memo PDF → auto-investigator nudge
+  # (transporter MSISDN cross-case link, derived_linkage chip) → "Approve → RIA"
+  # Source: hero moment #4 from raftaar_chat_DEMO.html
+  - id: beat_06
+    narrative_role: feature_coal_anchor
+    clip_type: mix
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_06.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_06.png    # screenshot: 442/25 Coal theft channel with nudge card
+    voiceover:
+      text: "Coal theft. Transporter network. MSISDN — teen alag cases mein linked. Auto-investigator surface karta hai. SP approve karta hai nudge ko."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "442/25 · COAL THEFT\nAUTO-INVESTIGATOR SURFACES THE LINK."
+    overlay:
+      enabled: true
+      components: [side_pill, copilot_chip]
+      side_pill_text: "derived_linkage · 0.87 confidence"
+      copilot_chip_text: "⚡ Auto-Investigator"
+    sound:
+      music_duck: true
+
+  # ── Beat 07: Evidence chain — SHA-256 at capture (8s, mix) ───────────────
+  # Evidence camera: SHA-256 hash on capture. Geo+timestamp. Officer-signed.
+  # Source: hero moment #5 from raftaar_chat_DEMO.html
+  - id: beat_07
+    narrative_role: feature_evidence_chain
+    clip_type: mix
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_07.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_07.png    # screenshot: evidence camera screen with SHA-256 visible
+    voiceover:
+      text: "SHA-256 — capture ke waqt. Geo-tagged. Officer-signed. Evidence is born court-ready at the moment it is created."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "SHA-256 AT CAPTURE.\nCOURT-READY FROM THE FIRST FRAME."
+    overlay:
+      enabled: true
+      components: [side_pill]
+      side_pill_text: "BSA §63(4) · M12 Chain"
+    sound:
+      music_duck: true
+
+  # ── Beat 08: Authority surface — bot only drafts (8s, mix) ───────────────
+  # "Pending in RIA" inbox. 3 cards (case diary · supervision note · evidence).
+  # Banner: "The bot only drafts. The officer decides."
+  # Source: hero moment #7 from raftaar_chat_DEMO.html
+  - id: beat_08
+    narrative_role: feature_authority
+    clip_type: mix
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_08.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_08.png    # screenshot: Pending in RIA inbox (s8)
+    voiceover:
+      text: "Bot only drafts. The officer decides. Desktop is the authority surface. Mobile creates nothing alone."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "THE BOT ONLY DRAFTS.\nTHE OFFICER DECIDES."
+    overlay:
+      enabled: true
+      components: [lower_third]
+      lower_third_text: "Human authority · AI assistance"
+    sound:
+      music_duck: true
+
+  # ── Beat 09: Cross-district federation — no PII (8s, mix) ────────────────
+  # #dhanbad-range channel: digest card.
+  # "MSISDN 94XX-XX21 — Dhanbad (2) + Bokaro (1). Only hashed identity shared upward."
+  # Analog to CCO's 7 field offices coordinating without raw data movement.
+  # Source: B-roll #12 from raftaar_chat_DEMO.html
+  - id: beat_09
+    narrative_role: feature_federation
+    clip_type: mix
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_09.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_09.png    # screenshot: #dhanbad-range channel digest card
+    voiceover:
+      text: "Cross-district intelligence — raw PII thane se bahar kabhi nahi jaata. Sirf hashed linkages upar jaate hain. Dhanbad ka data Dhanbad mein rehta hai."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "DHANBAD + BOKARO.\nPII NEVER LEAVES THE DISTRICT."
+    overlay:
+      enabled: true
+      components: [side_pill]
+      side_pill_text: "F6c · Insight Federation"
+    sound:
+      music_duck: true
+
+  # ── Beat 10: AI provenance chain (8s, digital/MG) ────────────────────────
+  # AIProvenance table: model_id, prompt_hash, final_sha256.
+  # "Every AI act is traceable. Every document, verifiable."
+  # Analog: mine closure certificate chain-of-custody (CCO's flagship initiative).
+  - id: beat_10
+    narrative_role: feature_provenance
+    clip_type: digital
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: remotion
+      composition: Beat10MG
+      prompt_file: beats/beat_10.prompt.md
+      aspect_ratio: "16:9"
+    voiceover:
+      text: "Har AI-assisted document ka poora provenance chain — model, prompt hash, human edit count. Subpoena-defensible by design."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "EVERY AI ACT IS TRACEABLE.\nEVERY DOCUMENT, VERIFIABLE."
+    overlay:
+      enabled: true
+      components: [hash_flash, side_pill]
+      hash_flash_label: "SHA-256 · final_sha256"
+      side_pill_text: "AIProvenance · BSA §63(4)"
+    sound:
+      music_duck: true
+
+  # ── Beat 11: Certified document delivery (8s, mix) ───────────────────────
+  # Court DM: PP Mishra receives chargesheet PDF southbound.
+  # "Court bench ko yahi dikhaata hoon."
+  # Analog: CCO issuing Final Mine Closure Certificates (25 issued by Feb 2026).
+  # Source: hero moment #8 from raftaar_chat_DEMO.html
+  - id: beat_11
+    narrative_role: feature_certified_delivery
+    clip_type: mix
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_11.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_11.png    # screenshot: court DM with chargesheet PDF southbound
+    voiceover:
+      text: "FIR se chargesheet. Certified. Southbound. The legal arc closes entirely within the sovereign substrate."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "FIR TO CHARGESHEET.\nCERTIFIED. SOVEREIGN."
+    overlay:
+      enabled: true
+      components: [side_pill]
+      side_pill_text: "Southbound · Court-ready PDF"
+    sound:
+      music_duck: true
+
+  # ── Beat 12: Ground truth — Dhanbad (8s, digital/MG) ─────────────────────
+  # Dhanbad map pin. BCCL/ECL territory marker.
+  # "Dhanbad, Jharkhand. 11 roles. 13 modules. Deployed."
+  # Governance override: place names allowed for this video (see governance.yaml).
+  - id: beat_12
+    narrative_role: ground_truth
+    clip_type: digital
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: remotion
+      composition: Beat12MG
+      prompt_file: beats/beat_12.prompt.md
+      aspect_ratio: "16:9"
+    voiceover:
+      text: "Dhanbad, Jharkhand. India ka coal capital. Pehla pilot yahan se — kyunki agar sovereign AI yahaan saabit hoti hai, toh woh har jagah saabit hoti hai."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "DHANBAD, JHARKHAND.\n11 ROLES · 13 MODULES · DEPLOYED."
+    overlay:
+      enabled: true
+      components: [lower_third]
+      lower_third_text: "Pilot District · Jharkhand Police"
+    sound:
+      music_duck: true
+      music_mood: building                # score begins to swell here
+
+  # ── Beat 13: Sovereign close (8s, digital/MG) ─────────────────────────────
+  # Vyomchara wordmark. Navy/gold.
+  # "If it works here —" / "it works everywhere."
+  # "Sovereign AI Infrastructure for the Republic."
+  - id: beat_13
+    narrative_role: sovereign_close
+    clip_type: digital
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: remotion
+      composition: Beat13MG
+      prompt_file: beats/beat_13.prompt.md
+      aspect_ratio: "16:9"
+    voiceover:
+      text: "Agar sovereign AI Dhanbad ke thane mein kaam karti hai — toh woh har jagah kaam karegi. Vyomchara. Sovereign AI infrastructure for the Republic."
+      provider: sarvam
+      speaker: hitesh
+      pace: 0.90
+    caption:
+      text: "SOVEREIGN AI INFRASTRUCTURE\nFOR THE REPUBLIC."
+    overlay:
+      enabled: true
+      components: [wordmark]
+      wordmark_text: "RAFTAAR"
+    sound:
+      music_duck: false
+      music_mood: swelling_resolve
+
+  # ── Beat 14: Cinematic close — the battalion (8s, irl) ────────────────────
+  # Mirror of beat_01. Same start frame, i2v reverse motion.
+  # Zoom OUT from iris → full face → battalion at attention → Indian tricolour.
+  # Score: full orchestral swell. Text: "RAFTAAR" on black fade at end.
+  - id: beat_14
+    narrative_role: cinematic_closer
+    clip_type: irl
+    duration_s: 8.0
+    continuity_from: beat_01            # same start frame, reverse motion
+    video:
+      provider: kling
+      model: kling-v2-1-master
+      prompt_file: beats/beat_14.prompt.md
+      aspect_ratio: "16:9"
+      start_frame: frames/beat_01.png   # same frame as opener — i2v zoom-out
+    voiceover:
+      text: ""
+      silent: true
+    caption:
+      text: ""
+      silent: true
+    overlay:
+      enabled: true
+      components: [wordmark]
+      wordmark_text: "RAFTAAR"
+      wordmark_timing: "fade_in_last_2s"
+    sound:
+      music_duck: false
+      music_mood: full_orchestral_swell  # tabla + strings + brass at full volume
+
+  # ── Beat 15: Logo outro (8s, digital) ─────────────────────────────────────
+  # RAFTAAR wordmark on navy/gold. Vyomchara sub-brand fades in.
+  # Tagline: "Sovereign AI Infrastructure for the Republic"
+  # No faces. Music fades to silence.
+  - id: beat_15
+    narrative_role: logo_outro
+    clip_type: digital
+    duration_s: 8.0
+    continuity_from: null
+    video:
+      provider: remotion
+      composition: Beat15Outro
+      prompt_file: beats/beat_15.prompt.md
+      aspect_ratio: "16:9"
+    voiceover:
+      text: ""
+      silent: true
+    caption:
+      text: ""
+      silent: true
+    overlay:
+      enabled: true
+      components: [wordmark]
+      wordmark_text: "RAFTAAR"
+    sound:
+      music_duck: true
+      music_fade_out: true

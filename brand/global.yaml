@@ -1,0 +1,25 @@
+# VideoForge — Tier 0 Brand Brain: GLOBAL floor (Vyomchara-wide)
+# Every client brain inherits this via `inherits: _global`. See META_SCHEMA.md §A.0.
+# Merge semantics (engine/brand_brain.py): list-of-dicts union by `id`,
+# string lists union preserving order, client overrides global on id collision.
+
+philosophy:
+  - { id: sovereign-not-dependent, statement: "Sovereign infrastructure for the Republic, not a foreign dependency." }
+  - { id: operational-reality,     statement: "Deployed in operational reality — TRL-9, not a pilot." }
+
+# Narrative archetypes the angle generator may choose from.
+archetypes:
+  - cinematic-trailer
+  - problem-solution-demo
+  - founder-monologue
+  - day-in-the-life
+
+# Reusable lenses / vocabulary available to every client.
+frameworks:
+  - sovereign-vs-dependent
+  - born-vs-bolted-on
+
+# Emotional doors available to all clients (clients may add more).
+psychology_doors:
+  - { id: authority, nerve: "The room that controls the standard." }
+  - { id: awe-scale, nerve: "National scale — many sites, one rail." }

@@ -1,0 +1,48 @@
+# Template: 45s Pitch Teaser (6 beats × 7.5s)
+# Use for: PhQ pitch, investor screen, conference reel, attach to email
+# Reference project: ../Video Workflow PhQ/
+
+meta:
+  duration_s: 45
+  beat_count: 6
+  beat_duration_s: 7.5
+  masters: [16x9, 9x16]
+  provider: kling
+  model: kling-v2-1-master
+  speaker: hitesh
+  pace: 0.95
+  mode: continuous
+
+# Narrative arc: HOOK → PROBLEM → REVEAL → PROOF × 2 → CLOSE
+
+beats:
+  - id: beat_01
+    narrative_role: hook
+    clip_type: irl
+    notes: "3-second visual question. Strongest single image. No VO — pure hook."
+
+  - id: beat_02
+    narrative_role: problem
+    clip_type: mix
+    notes: "The institutional pain — stated as systemic, not personal failure."
+
+  - id: beat_03
+    narrative_role: solution_reveal
+    clip_type: digital
+    notes: "RAFTAAR appears. One-line philosophy. On-prem sovereignty claim."
+
+  - id: beat_04
+    narrative_role: proof_1
+    clip_type: mix
+    notes: "Most compelling product moment for this specific audience."
+
+  - id: beat_05
+    narrative_role: proof_2
+    clip_type: mix
+    notes: "Second product moment. Human authority / 'bot only drafts' beat."
+
+  - id: beat_06
+    narrative_role: sovereign_close_logo
+    clip_type: digital
+    silent: true
+    notes: "RAFTAAR wordmark + tagline. 'Field-first. Police-approved.' or audience-specific close."

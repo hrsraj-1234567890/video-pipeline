@@ -1,0 +1,10 @@
+# Coherence rules for the angle-space generator (Claude-orchestrated).
+# Each rule constrains which (dimension-A value, dimension-B value) pairs may
+# co-occur in a single candidate plan. Claude re-reads these and MUST NOT emit
+# a candidate that violates a `deny`. Tokens are `<dim>:<id>` with
+# dim in {door, thesis, audience, archetype}.
+rules:
+  - { a: "audience:dgp-procurement", b: "archetype:founder-monologue", effect: deny,  why: "Procurement buyers want institutional proof, not a founder talking head." }
+  - { a: "audience:dgp-procurement", b: "door:pride",                  effect: deny,  why: "Pride is the field officer's nerve; the DGP room responds to authority/risk." }
+  - { a: "audience:field-officer",   b: "archetype:founder-monologue", effect: deny,  why: "Field officers respond to day-in-the-life or problem-solution, not a monologue." }
+  - { a: "audience:field-officer",   b: "door:pride",                  effect: allow, why: "Canonical pairing — the officer whose work holds up." }

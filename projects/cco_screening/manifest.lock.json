@@ -1,0 +1,32 @@
+{
+  "video_id": "raftaar/cco_screening",
+  "title": "RAFTAAR — CCO Screening",
+  "audience_slice": "government-regulator",
+  "duration_s": 120.0,
+  "beat_count": 15,
+  "template": "product_reel",
+  "masters": ["16x9"],
+  "created": "2026-06-04",
+  "governance_override": "projects/raftaar/cco_screening/governance.yaml",
+  "sarvam_speaker": "hitesh",
+  "sarvam_pace": 0.90,
+  "assets": [
+    { "id": "beat_01", "stage": "generate", "clip_type": "irl",     "status": "pending", "start_frame": "frames/beat_01.png", "output_path": "cinematic/beat_01.mp4" },
+    { "id": "beat_02", "stage": "generate", "clip_type": "mix",     "status": "pending", "start_frame": "frames/beat_02.png", "output_path": "cinematic/beat_02.mp4" },
+    { "id": "beat_03", "stage": "generate", "clip_type": "irl",     "status": "pending", "start_frame": "frames/beat_03.png", "output_path": "cinematic/beat_03.mp4" },
+    { "id": "beat_04", "stage": "overlay",  "clip_type": "digital", "status": "pending", "composition": "Beat04MG",           "output_path": "cinematic/beat_04.mp4" },
+    { "id": "beat_05", "stage": "generate", "clip_type": "mix",     "status": "pending", "start_frame": "frames/beat_05.png", "output_path": "cinematic/beat_05.mp4" },
+    { "id": "beat_06", "stage": "generate", "clip_type": "mix",     "status": "pending", "start_frame": "frames/beat_06.png", "output_path": "cinematic/beat_06.mp4",
+      "notes": "ANCHOR BEAT — Coal theft channel legibility is mandatory. frames/beat_06.png must show '442/25 · Coal theft' readable." },
+    { "id": "beat_07", "stage": "generate", "clip_type": "mix",     "status": "pending", "start_frame": "frames/beat_07.png", "output_path": "cinematic/beat_07.mp4" },
+    { "id": "beat_08", "stage": "generate", "clip_type": "mix",     "status": "pending", "start_frame": "frames/beat_08.png", "output_path": "cinematic/beat_08.mp4" },
+    { "id": "beat_09", "stage": "generate", "clip_type": "mix",     "status": "pending", "start_frame": "frames/beat_09.png", "output_path": "cinematic/beat_09.mp4" },
+    { "id": "beat_10", "stage": "overlay",  "clip_type": "digital", "status": "pending", "composition": "Beat10MG",           "output_path": "cinematic/beat_10.mp4" },
+    { "id": "beat_11", "stage": "generate", "clip_type": "mix",     "status": "pending", "start_frame": "frames/beat_11.png", "output_path": "cinematic/beat_11.mp4" },
+    { "id": "beat_12", "stage": "overlay",  "clip_type": "digital", "status": "pending", "composition": "Beat12MG",           "output_path": "cinematic/beat_12.mp4" },
+    { "id": "beat_13", "stage": "overlay",  "clip_type": "digital", "status": "pending", "composition": "Beat13MG",           "output_path": "cinematic/beat_13.mp4" },
+    { "id": "beat_14", "stage": "generate", "clip_type": "irl",     "status": "pending", "start_frame": "frames/beat_01.png", "output_path": "cinematic/beat_14.mp4",
+      "notes": "Same start frame as beat_01. i2v zoom-out motion. continuity_from: beat_01." },
+    { "id": "beat_15", "stage": "overlay",  "clip_type": "digital", "status": "pending", "composition": "Beat15Outro",        "output_path": "cinematic/beat_15.mp4" }
+  ]
+}

@@ -1,0 +1,129 @@
+# Template: 120s Product Film (15 beats × 8s)
+# Use for: institutional product films, audience screenings, pitch leave-behinds
+# Reference project: projects/cco_screening/
+
+meta:
+  duration_s: 120
+  beat_count: 15
+  beat_duration_s: 8
+  masters: [16x9]
+  provider: kling
+  model: kling-v2-1-master
+  speaker: hitesh
+  pace: 0.90
+  mode: continuous
+
+# Narrative arc — fill in per project
+# psychology: PRIDE → RECOGNITION → CONVICTION → TRUST → ASPIRATION
+
+beats:
+  - id: beat_01
+    narrative_role: cinematic_opener
+    clip_type: irl
+    silent: true
+    notes: "Cinematic hook. No VO. Sets tone and stakes visually."
+
+  - id: beat_02
+    narrative_role: institutional_context
+    clip_type: mix
+    notes: "Show the world the product lives in. Frame the problem as a system constraint, never officer failure."
+
+  - id: beat_03
+    narrative_role: human_stake
+    clip_type: irl
+    silent: true
+    notes: "One person carrying real responsibility. Let it breathe — no VO, no caption."
+
+  - id: beat_04
+    narrative_role: philosophy_reveal
+    clip_type: digital
+    notes: "RAFTAAR appears. The core philosophy claim. On-prem / sovereign claim."
+
+  - id: beat_05
+    narrative_role: feature_1
+    clip_type: mix
+    notes: "First capability. Role-scaled AI. Most accessible product moment."
+
+  - id: beat_06
+    narrative_role: feature_2_anchor
+    clip_type: mix
+    notes: "ANCHOR BEAT — most relevant to specific audience. Tailor per project."
+
+  - id: beat_07
+    narrative_role: feature_3
+    clip_type: mix
+    notes: "Evidence / compliance chain. SHA-256 / provenance moment."
+
+  - id: beat_08
+    narrative_role: feature_4_authority
+    clip_type: mix
+    notes: "Human authority over AI. Bot drafts, officer decides. Must be explicit."
+
+  - id: beat_09
+    narrative_role: feature_5
+    clip_type: mix
+    notes: "Cross-entity intelligence / federation. No raw PII moves."
+
+  - id: beat_10
+    narrative_role: feature_6_provenance
+    clip_type: digital
+    notes: "Full AI provenance chain. Subpoena-defensible. Regulatory compliance."
+
+  - id: beat_11
+    narrative_role: feature_7_delivery
+    clip_type: mix
+    notes: "Certified document delivery. Full arc closes."
+
+  - id: beat_12
+    narrative_role: ground_truth
+    clip_type: digital
+    notes: "Deployment geography / proof point. Credibility anchor."
+
+  - id: beat_13
+    narrative_role: sovereign_close
+    clip_type: digital
+    silent_caption: true
+    notes: "Sovereign claim. Typography only. 'If it works here — it works everywhere.'"
+
+  - id: beat_14
+    narrative_role: cinematic_closer
+    clip_type: irl
+    silent: true
+    continuity_from: beat_01
+    notes: "Bookend of beat_01. Reverse motion from same start frame. Institutional pride close."
+
+  - id: beat_15
+    narrative_role: logo_outro
+    clip_type: digital
+    silent: true
+    notes: "RAFTAAR wordmark + Vyomchara. No contact info. Music fades to silence."
+
+# Governance defaults (override in project governance.yaml)
+governance:
+  wordmark: RAFTAAR
+  palette_navy: "#0B1A33"
+  palette_gold: "#D4AF37"
+  banned_phrases:
+    - deep-tech
+    - startup
+    - SaaS
+    - cutting-edge
+    - game-changer
+    - disruption
+    - M1
+    - M2
+    - M3
+    - M4
+    - M5
+    - M6
+    - M7
+    - M8
+    - M9
+    - M10
+    - M11
+    - M12
+    - M13
+  locked_phrases:
+    - "Your data never leaves your district node."
+    - "The bot only drafts. The officer decides."
+    - "Sovereign AI Infrastructure for the Republic."

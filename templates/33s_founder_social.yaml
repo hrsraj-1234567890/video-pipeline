@@ -1,0 +1,64 @@
+# Template: 33s Founder Social (5 beats × 6s + logo 3s)
+# Use for: LinkedIn native video, Instagram Reels, X/Twitter video post
+# Register: PR voice rules — Mehta/Karp/Helsing register. No hashtags in captions. No emojis.
+
+meta:
+  duration_s: 33
+  beat_count: 6
+  masters: [9x16_reels, 9x16, 1x1]
+  provider: kling
+  model: kling-v2-1-master
+  speaker: hitesh
+  pace: 0.92
+  mode: continuous
+
+# Narrative arc: HOOK (3s) → INSIGHT → PROOF × 2 → CALL-TO-REFLECT → LOGO
+
+beats:
+  - id: beat_01
+    narrative_role: hook
+    duration_s: 3
+    clip_type: irl
+    notes: "First 3 seconds decides retention. Visual question — no text. Thumb-stopper."
+
+  - id: beat_02
+    narrative_role: insight
+    duration_s: 6
+    clip_type: mix
+    notes: "The founder's observation. First-person register. Not a product pitch — a point of view."
+
+  - id: beat_03
+    narrative_role: proof_1
+    duration_s: 6
+    clip_type: mix
+    notes: "Evidence for the insight. Field observation or product moment."
+
+  - id: beat_04
+    narrative_role: proof_2
+    duration_s: 6
+    clip_type: mix
+    notes: "Second proof. May be a contrasting example or deepening."
+
+  - id: beat_05
+    narrative_role: call_to_reflect
+    duration_s: 6
+    clip_type: irl
+    notes: "Leave the viewer with a question, not a CTA. Institutional register — no 'link in bio'."
+
+  - id: beat_06
+    narrative_role: logo_outro
+    duration_s: 6
+    clip_type: digital
+    silent: true
+    notes: "Vyomchara wordmark only. No contact. Music fades."
+
+# PR voice rules (from MEMORY.md)
+voice:
+  register: "Mehta/Karp/Helsing — institutional gravity, no LinkedIn cringe"
+  banned: ["hashtags", "emojis", "leveraging", "excited to announce", "proud to share", "thrilled"]
+  founders:
+    - name: Harsh Raj
+      tilt: ground operations + campaign strategy
+    - name: Somu Prajapati
+      tilt: higher-room BD + tech-vision soundness
+  rule: "Never describe Somu as 'the CTO'. Two co-founders, equal partnership."

@@ -1,0 +1,50 @@
+# VideoForge — Tier 0 Brand Brain: Raftaar (police evidence-tech)
+# Inherits the Vyomchara global floor. See META_SCHEMA.md §A.0.
+client: raftaar
+inherits: _global
+
+philosophy:
+  - { id: court-ready-at-capture,  statement: "Evidence is born court-ready at the moment of capture." }
+  - { id: one-rail,                statement: "One rail from capture to courtroom, zero custody gaps." }
+  - { id: sovereign-not-dependent, statement: "Sovereign infrastructure, not a foreign dependency." }
+
+audiences:
+  - id: dgp-procurement
+    who: "IPS / DGP procurement track"
+    already_believes: "We have e-Sakshya — why another tool?"
+    pains: [admissibility-risk, vendor-lockin]
+    open_doors: [authority, career-risk-aversion]
+  - id: field-officer
+    who: "Station-house officer, in the field"
+    already_believes: "More tech = more paperwork."
+    pains: [paperwork-burden, blame-when-evidence-fails]
+    open_doors: [pride, fear-of-failure]
+  - id: government-regulator
+    who: "Senior IAS/IRS/Railway officer on central deputation to a regulatory body (CCO, CCI, IRDAI analog)"
+    already_believes: "AI is useful, but sovereignty and accountability are non-negotiable for government."
+    pains: [data-sovereignty, institutional-paper-burden, provenance-gap, multi-location-coordination]
+    open_doors: [pride-in-institution, regulatory-legacy, data-sovereignty]
+    notes: >
+      Engages as a peer, not a buyer. Evaluates whether the builder can be trusted with
+      sovereign infrastructure. Responds to: on-prem data residency, human-authority
+      preserved over AI, full provenance chain, cross-district coordination without PII
+      movement, institutional pride framing. Exemplar: Sajeesh Kumar N., Coal Controller of India.
+
+pains:
+  - { id: admissibility-risk,           statement: "Cases lost on chain-of-custody technicalities.", evidence: "NCRB 2024 rejection data" }
+  - { id: vendor-lockin,                statement: "Locked into a foreign SaaS vendor for sovereign evidence.", evidence: "procurement interviews" }
+  - { id: paperwork-burden,             statement: "Every digital tool adds paperwork at the station.", evidence: "field interviews" }
+  - { id: blame-when-evidence-fails,    statement: "The officer blamed for a case lost upstream.", evidence: "field interviews" }
+  - { id: data-sovereignty,             statement: "Institutional data must never leave the district node or a foreign cloud.", evidence: "government IT policy" }
+  - { id: institutional-paper-burden,   statement: "Regulatory compliance generates more paper than the regulated activity.", evidence: "CCO mine-closure workflow interviews" }
+  - { id: provenance-gap,               statement: "AI-assisted documents lack traceable authorship for legal and audit purposes.", evidence: "BSA §63(4) + CCO mine-closure certificate requirements" }
+  - { id: multi-location-coordination,  statement: "Field offices (7 locations for CCO; 600+ thanas for police) operate without shared intelligence.", evidence: "CCO Dhanbad/Ranchi/Bilaspur topology" }
+
+psychology_doors:
+  - { id: pride,                nerve: "The officer whose work holds up in court." }
+  - { id: fear-of-failure,      nerve: "The case lost on a technicality you didn't cause." }
+  - { id: career-risk-aversion, nerve: "A procurement choice that can't be second-guessed." }
+
+frameworks:
+  - sovereign-vs-dependent
+  - born-vs-bolted-on
